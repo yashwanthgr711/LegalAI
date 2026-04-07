@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LegalAI Defender</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>⚖️ LegalAI</h2>
+    <button class="new-chat" onclick="createNewChat()">+ New Chat</button>
+    <div id="chatHistory" class="history"></div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <span>LegalAI Defender</span>
+      <span class="badge">⚠️ Not Legal Advice</span>
+    </div>
+
+    <div id="chatContainer" class="chat-container">
+      <div class="message ai">👋 Hello! Describe your legal issue and I’ll guide you.</div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="Ask your legal question...">
+      <button onclick="sendMessage()">➤</button>
+      <button onclick="startVoiceInput()">🎤</button>
+      <!-- Toggle Pause/Resume button -->
+      <button id="toggleSpeechBtn" onclick="toggleSpeech()">⏸ Pause</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

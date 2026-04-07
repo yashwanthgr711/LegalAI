@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LegalAI Defender</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<style>
+/* ===== LANDING PAGE ONLY ===== */
+.landing-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    background: radial-gradient(circle at top, #111827, #0B0F19);
+}
+
+.hero-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 60px rgba(0,0,0,0.6);
+    max-width: 500px;
+    animation: fadeIn 1s ease;
+}
+
+.hero-card h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.hero-card p {
+    color: #9CA3AF;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+.cta-btn {
+    padding: 14px 30px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #3B82F6, #2563EB);
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+    box-shadow: 0 0 25px rgba(59,130,246,0.5);
+}
+
+.cta-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+}
+
+/* FOOTER */
+.footer {
+    position: absolute;
+    bottom: 20px;
+    color: #6B7280;
+    font-size: 13px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="landing-wrapper">
+
+    <div class="hero-card">
+        <h1>⚖️ LegalAI Defender</h1>
+        <p>Understand your rights. Take action with AI-powered legal guidance.</p>
+
+        <form method="POST" style="display: flex; flex-direction: column; gap: 10px; align-items: center;">
+            <input type="text" name="username" placeholder="Username" required style="padding: 10px; border-radius: 5px; border: none; width: 200px;">
+            <input type="password" name="password" placeholder="Password" required style="padding: 10px; border-radius: 5px; border: none; width: 200px;">
+            <button type="submit" class="cta-btn" style="margin-top: 10px;">Start Consultation →</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        Built for hackathons • Powered by AI
+    </div>
+
+</div>
+
+</body>
+</html>
